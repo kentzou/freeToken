@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "fadcf654337dce72c10e41546ef7d8759609e89a",
-  "detectedAt": "2026-11-28T20:20:50.145Z",
+  "upstreamSha": "c95d3a4bb0c98b0c86c2ec37175f11ae96dbad29",
+  "detectedAt": "2026-11-29T07:43:12.364Z",
   "changes": [
     {
       "kind": "card",
@@ -86,6 +86,27 @@
           "field": "updated",
           "from": "2026-11-24",
           "to": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "麦块云 · 每日签到送 1 亿 Token（DeepSeek）",
+      "before": {
+        "name": "麦块云 · 每日签到送 1 亿 Token（DeepSeek）",
+        "type": "工具",
+        "modality": "DeepSeek V4.1 Flash · GLM 系列（麦块本地部署）",
+        "quota": "每日签到得 10 鱼币可兑 1 亿 Token（DeepSeek V4.1 Flash 优先通道），当日 24:00 清零；用尽自动转不限量通道。",
+        "link": "https://minekuai.cn",
+        "limited": null,
+        "updated": "2026-11-10"
+      },
+      "after": null,
+      "fields": [
+        {
+          "field": "(整条)",
+          "from": "存在",
+          "to": null
         }
       ]
     }
