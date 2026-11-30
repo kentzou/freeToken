@@ -1,11 +1,14 @@
 {
   "source": "https://igetoken.com/perks/",
   "sourceName": "iGetoken Agent 福利社",
-  "scopeNote": "共 12 个产品的积分 / 福利。这是 产品内积分 ，与本站「免费 API Token」是两类东西——积分 不能导出为 API Key ，只能在对应产品内使用（对话 / 生成 / 技能）。",
+  "scopeNote": "共 15 个产品的积分 / 福利。这是 产品内积分 ，与本站「免费 API Token」是两类东西——积分 不能导出为 API Key ，只能在对应产品内使用（对话 / 生成 / 技能）。",
   "rightsNote": "本站仅登记条目原文与厂商链接，文案版权归原作者；进主卡片区前须逐条回打厂商官方页取证。",
-  "fetchedAt": "2026-10-28T02:31:29.821Z",
-  "declaredCount": 12,
-  "itemCount": 12,
+  "fetchedAt": "2026-11-30T02:22:14.867Z",
+  "declaredCount": 15,
+  "itemCount": 15,
+  "tablessCategories": [
+    "free_tier"
+  ],
   "items": [
     {
       "id": "AtomCode|signin",
@@ -39,6 +42,21 @@
       ]
     },
     {
+      "id": "Freebuff（Codebuff 团队）|free_tier",
+      "name": "Freebuff（Codebuff 团队）",
+      "category": "free_tier",
+      "categoryLabel": "福利",
+      "title": "免订阅 / 免绑卡 / 免 API Key 的免费编程 Agent：自带 9 个子 Agent 与多款免费模型",
+      "quota": "每日免费额度按地区差异：美加英澳新等 30 小时/天，其他国家 5 小时/天，VPN 或代理 4 小时/天；按「Freebucks」计量，免费档每天 25 Freebucks（VPN 20）",
+      "summary": "无需注册、无需配置：`npm install -g freebuff`（需 Node.js 18+），进入项目目录执行 `freebuff` 即可；提供终端 CLI、桌面端、网页端、云端与聊天五种形态",
+      "terms": "每日 · 长期可领 · 每日额度午夜重置、当日不结转；广告支持（终端提示符上方一行文字广告）",
+      "disclaimer": "🔴 产品内额度，不可导出为 API Key：免费模型（MiMo V2.6 Flash 为默认、GLM 5.3 Flash、DeepSeek V4.1 Flash 10/17、Solar Pro 4、Solar Mini 4、Space Bunny Alpha 等）只能在 Freebuff 客户端内消耗。⚠️ **免费档是 limited mode**：每天 6 个 1 小时会话，GPT-6 Luna、MiMo V2.6 Pro、DeepSeek V4.1 Flash Fast 等只对 full access（付费）开放。⚠️ 地区差异极大——上述 20 国 30 小时/天，其他国家仅 5 小时/天、用 VPN 反而降到 4 小时/天。🔴 隐私需注意：官方明示会收集 prompts、messages、代码、文件、仓库数据与 agent trace 用于广告个性化（上传的文件与所连仓库不共享给广告方）→ 涉密 / NDA 代码别用，改用 BYOK 工具。",
+      "checkedAt": "10/28 已核实",
+      "links": [
+        "https://freebuff.com/cli"
+      ]
+    },
+    {
       "id": "MiniMax Code|signin",
       "name": "MiniMax Code",
       "category": "signin",
@@ -69,6 +87,21 @@
       ]
     },
     {
+      "id": "WorkBuddy 教育公益版|limited",
+      "name": "WorkBuddy 教育公益版",
+      "category": "limited",
+      "categoryLabel": "限时活动",
+      "title": "全国教师每月 2000 积分，连续 12 个月（不限地区与学段）",
+      "quota": "每月 2000 积分，连续 12 个月（合计 24000 积分）",
+      "summary": "全国范围内小学 / 中学 / 高校教师均可申领；通过「腾讯 WorkBuddy」微信公众号底部菜单「教育公益」或官方二维码进入申领入口，填写姓名、手机号、学校等身份信息并提交审核；以学校或区域为单位申领的，可由相关单位统一报送、集中办理开通",
+      "terms": "长期可领 · 审核通过后 3 个工作日内开通；此后每月 1 号积分自动补满、无需手动领取，连续 12 个月",
+      "disclaimer": "🔴 产品内积分，不可导出为 API Key，仅限 WorkBuddy 教育公益版内使用（备课、课件生成、家校沟通、学情分析等）。腾讯 SSV 数字教育实验室与 WorkBuddy 团队联合研发，首发实验地为深圳福田区（约 110 所学校、近 1.3 万名教师全配备）。内置 209 位教育专家（联合北大、北师大），把教学设计、家校共育、学生成长等场景做成现成入口，教师不必先写提示词。⚠️ 登录需在账号列表里选「教育公益版」，看不到要先升级客户端至 5.8.0 及以上。官方未公布 12 个月计划的截止日期，申领前建议先确认入口仍开放。",
+      "checkedAt": "10/28 已核实",
+      "links": [
+        "https://www.workbuddy.cn/"
+      ]
+    },
+    {
       "id": "WorkBuddy 海外版|invite",
       "name": "WorkBuddy 海外版",
       "category": "invite",
@@ -92,8 +125,8 @@
       "quota": "100 平台积分/天（连续签满 7 天额外 +1000）",
       "summary": "WorkBuddy 个人中心「Buddy 加油站」每日签到（PC 客户端 / 小程序，积分互通）",
       "terms": "每日 · 长期可领 · 当期有效（按期滚动，积分为通用积分、有效期以产品内积分详情为准）",
-      "disclaimer": "产品内积分，不可导出为 API Key，仅限 WorkBuddy 产品内使用。签到按「期」滚动：在「Buddy 加油站」每日领 100 积分，连续签满 7 天额外 +1000（一轮 7 天合计 1700），断签会清零连续天数；一期结束后入口暂时下线、等下一期开启，期次与截止以客户端「Buddy加油站·N期 M/D结束」显示为准。第 10 期已于 2026-10-15 结束；第 11 期是否已开启及截止日期官方未公布（2026-10-15 联网核查未见公告），未知，建议下次开启后尽快领取。⚠️ 不建议用脚本自动签到（官方检测到异常会回收积分）。",
-      "checkedAt": "10/15 已核实",
+      "disclaimer": "产品内积分，不可导出为 API Key，仅限 WorkBuddy 产品内使用。签到按「期」滚动：在「Buddy 加油站」每日领 100 积分，连续签满 7 天额外 +1000（一轮 7 天合计 1700），断签会清零连续天数；一期结束后入口暂时下线、等下一期开启。第 10 期已于 2026-10-15 结束；**第 11 期已开启，但自 2026-10-28 核实起客户端不再显示结束日期**（此前每期都标注「Buddy加油站·N期 M/D结束」，本期无此标注）→ 官方无公开截止日，站内按「长期可领 / 无截止」处理，期次与规则以客户端实际显示为准。⚠️ 不建议用脚本自动签到（官方检测到异常会回收积分）。",
+      "checkedAt": "10/28 已核实",
       "links": [
         "https://www.workbuddy.cn/"
       ]
@@ -103,7 +136,7 @@
       "name": "WorkBuddy",
       "category": "student",
       "categoryLabel": "学生认证",
-      "title": "开学季送 1000 平台积分",
+      "title": "开学季送 1000 平台积分（已于 2026-10-31 结束）",
       "quota": "1000 平台积分",
       "summary": "高校在读学生 + 微信学生身份认证（扫码小程序 + 手机号授权）",
       "terms": "一次性 · 截止 2026-10-31 · 领取之日起 3 个月内有效",
@@ -111,6 +144,21 @@
       "checkedAt": "09/02 已核实",
       "links": [
         "https://www.workbuddy.cn/events/campus-freshman/"
+      ]
+    },
+    {
+      "id": "WorkBuddy（企业微信入口）|limited",
+      "name": "WorkBuddy（企业微信入口）",
+      "category": "limited",
+      "categoryLabel": "限时活动",
+      "title": "企业微信内领 2000 积分限免名额：11/14 截止（已于 11/14 结束）",
+      "quota": "2000 积分（限免试用名额）",
+      "summary": "已开通学校企业微信的师生：企业微信桌面端升级至 5.0.12 及以上 → 左上角头像 → 设置 → 关于 → 检查更新 → 左侧边栏「智能机器人」→ 进入首页点击 WorkBuddy「领取使用」",
+      "terms": "一次性 · 截止 2026-11-14 · 名额有限、先到先得，官方未公布积分有效期",
+      "disclaimer": "🔴 产品内积分，不可导出为 API Key，仅限 WorkBuddy 产品内使用。⚠️ **与「教育公益版」是两个独立入口、名额与积分不互通**（官方明确）：企业微信渠道先到先得且有硬截止（11/14），建议已开通企微的教师优先走这条；未领到的再走公众号教育公益版入口（审核制、无硬截止）。名额耗尽后入口即关闭。 【11/17 归档口径】本轮名额已随 11/14 截止，入口可能已关闭；教育公益版（公众号入口）仍按审核制长期开放，两者独立。",
+      "checkedAt": "10/28 已核实",
+      "links": [
+        "https://www.workbuddy.cn/"
       ]
     },
     {
@@ -189,5 +237,5 @@
       ]
     }
   ],
-  "sourceFingerprint": "1cda1a9cf942f588"
+  "sourceFingerprint": "1efb6787dfef800e"
 }

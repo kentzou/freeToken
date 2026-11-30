@@ -1,10 +1,10 @@
 {
-  "lastSyncedSha": "c95d3a4bb0c98b0c86c2ec37175f11ae96dbad29",
-  "lastSyncedAt": "2026-11-29T07:43:12.364Z",
-  "sourceFingerprint": "0c8a7c505d9a2436",
+  "lastSyncedSha": "c0ab925c8949c9848537119690e5cf9f70290f58",
+  "lastSyncedAt": "2026-11-30T02:29:43.906Z",
+  "sourceFingerprint": "5ab27a127c36cb3e",
   "localFingerprint": "a0ff9d459966898d",
   "counts": {
-    "tokens": 98,
+    "tokens": 97,
     "donots": 22
   }
 }
