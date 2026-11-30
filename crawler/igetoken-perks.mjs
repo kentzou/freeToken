@@ -9,7 +9,7 @@
  *  取数口径：抓 HTML 而非 RSS——实测 2026-10-15 rss.xml 的 /perks/ 只有 8 条（速报流），
  *  列表页是全集 12 条，且只有列表页带「MM/DD 已核实」与直达厂商官网的领取链接。
  *  改版防线不靠正则准，靠三处 fail-stop：网格锚点、页面自述的「共 N 个产品」与解析条数对账、
- *  每卡必备字段与类别集合（类别集合取自页面自己的 filter-tabs，对方加档时自动跟）。 */
+ *  每卡必备字段与类别形状闸（类别只校验 slug 形状，档位外的类别原样入账并列进 tablessCategories）。 */
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -41,15 +41,22 @@ export function parsePerks(html, { now }) {
   const declared = scopeNote.match(/共\s*(\d+)\s*个产品/);
   if (!declared) throw new Error(`igetoken /perks 形态异常：定位声明里读不到「共 N 个产品」（原文：${scopeNote.slice(0, 40)}）`);
 
-  // 类别合法集取自页面自己的筛选档位（除 all）：对方新增一档时这里自动放宽，不必改代码
+  // 档位只当「页面的展示分组」，不当卡片类别的白名单：2026-11-30 实测上游给 Freebuff 立了
+  // data-category="free_tier" 的卡，却没有同档位的筛选按钮——按白名单硬拒会把整本账判死（
+  // crawl-igetoken-perks 连续两天红灯就是这条）。处置：类别仍必须过 slug 形状闸（挡住改版把
+  // 类名写成散文/空串/带空白），档位外的类别原样入账，并列进 tablessCategories 留痕——
+  // 「上游多了一档却没给我们筛选项」要看得见，不能静默吞掉，也不能因此丢掉整张卡。
   const tabs = [...html.matchAll(/data-filter="([^"]+)"/g)].map((m) => m[1]).filter((v) => v !== "all");
   if (tabs.length === 0) throw new Error("igetoken /perks 形态异常：读不到任何 filter 档位");
+  const CATEGORY_RE = /^[a-z][a-z0-9_]{0,31}$/;
+  const tabless = new Set();
 
   const items = [];
   for (const [, category, href, body] of html.matchAll(CARD_RE)) {
-    if (!tabs.includes(category)) {
-      throw new Error(`igetoken /perks 形态异常：卡片类别 ${category} 不在页面档位 ${tabs.join("/")} 内`);
+    if (!CATEGORY_RE.test(category)) {
+      throw new Error(`igetoken /perks 形态异常：卡片类别 ${JSON.stringify(category)} 不是 slug（改版把类名写坏了）`);
     }
+    if (!tabs.includes(category)) tabless.add(category);
     const name = field(body, /<span class="rounded-md bg-slate-900[^"]*">([\s\S]*?)<\/span>/);
     const label = field(body, /<span class="rounded-md bg-slate-100[^"]*">([\s\S]*?)<\/span>/);
     // 领取链接实测有「A 与 B」写在同一个 href 里的上游脏数据（atomgit 那张），按 URL 全收不做取舍
@@ -98,6 +105,9 @@ export function parsePerks(html, { now }) {
     fetchedAt: now,
     declaredCount: Number(declared[1]),
     itemCount: items.length,
+    // 有卡、但页面没有对应筛选档位的类别（定序后入账）：留痕用，正常应为空。
+    // 键恒在（空数组也写），否则「第一次出现 tabless」会让 schema 变形，下游取键要写两套。
+    tablessCategories: [...tabless].sort(),
     items,
     // 内容指纹：只对「台账真正收录的那部分」（定位声明 + 定序后的卡片）取 sha256(16)。
     // 刻意不 hash 整页字节——实测同一批 12 条内容连抓两次整页 sha 就不同：页面里有 Cloudflare

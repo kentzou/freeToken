@@ -51,14 +51,26 @@ describe("iGetoken 积分福利台账（线索文件，出处页自述不可导�
     expect(JSON.stringify(doc)).not.toMatch(/<strong>/);
   });
 
-  it("fail-stop 六形态全抛：缺网格 / 缺定位声明 / 读不到条数 / 档位外类别 / 缺额度原句 / 静默丢条目", () => {
+  it("fail-stop 六形态全抛：缺网格 / 缺定位声明 / 读不到条数 / 类别不是 slug / 缺额度原句 / 静默丢条目", () => {
     expect(() => parsePerks("<div id=\"other-grid\"></div>", { now: NOW })).toThrow(/perks-grid/);
     expect(() => parsePerks(FIXTURE.replace(/<h1[\s\S]*?<\/p>/, ""), { now: NOW })).toThrow(/定位声明/);
     expect(() => parsePerks(FIXTURE.replace("共 <strong>2</strong> 个产品", "若干产品"), { now: NOW })).toThrow(/共 N 个产品/);
-    expect(() => parsePerks(FIXTURE.replace('data-category="invite"', 'data-category="bonus"'), { now: NOW })).toThrow(/不在页面档位/);
+    expect(() => parsePerks(FIXTURE.replace('data-category="invite"', 'data-category="Bonus Alert!"'), { now: NOW })).toThrow(/不是 slug/);
     expect(() => parsePerks(FIXTURE.replace(/<p class="mt-1\.5[^]*?<\/p>/, ""), { now: NOW })).toThrow(/缺 quota/);
     // 解析少一张而对方自述没改＝改版静默丢条目，必须响亮拒绝而不是写一份少一条的账
     expect(() => parsePerks(FIXTURE.replace(card("B 家", "signin", "https://b.example.com/", "每日 100 <strong>积分</strong>（当日有效）"), ""), { now: NOW })).toThrow(/页面自述 2 个产品/);
+  });
+
+  it("档位不是白名单：有卡无档的类别照收并入 tablessCategories 留痕（2026-11-30 free_tier 实测形态）", () => {
+    // 上游给 Freebuff 立了 data-category="free_tier" 的卡，却没有同档位的筛选按钮。
+    // 按白名单硬拒会把整本账判死（crawl-igetoken-perks 连续两天红灯）；照收但不静默：
+    // 类别进 tablessCategories，人一眼能看出「上游多了一档却没给我们筛选项」。
+    const doc = parsePerks(FIXTURE.replace('data-category="invite"', 'data-category="free_tier"'), { now: NOW });
+    expect(doc.itemCount).toBe(2);
+    expect(doc.items.map((i: any) => i.id)).toContain("A 家|free_tier");
+    expect(doc.tablessCategories).toEqual(["free_tier"]);
+    // 全部类别都在档位内时恒为空数组（键恒在，下游不必写两套取键）
+    expect(parsePerks(FIXTURE, { now: NOW }).tablessCategories).toEqual([]);
   });
 
   it("同名同档两张＝身份键失效，拒绝产一份会撒谎的台账", () => {
