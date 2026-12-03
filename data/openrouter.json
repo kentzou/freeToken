@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-02T17:06:24.173Z",
-  "totalModels": 465,
-  "freeModelCount": 13,
+  "fetchedAt": "2026-12-03T21:15:22.078Z",
+  "totalModels": 468,
+  "freeModelCount": 15,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
     "scope": "account",
@@ -142,8 +142,19 @@
       "moderated": false
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "modality": "text+image->text",
+      "moderated": false
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "freeVariant": true,
       "tokenPriceZero": true,
       "quotaRef": "quotaPolicy",
@@ -162,7 +173,18 @@
       "maxCompletionTokens": 900000,
       "modality": "text->text",
       "moderated": false
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 262144,
+      "maxCompletionTokens": 235929,
+      "modality": "text->text",
+      "moderated": false
     }
   ],
-  "sourceFingerprint": "a2cfd00a81f5c241"
+  "sourceFingerprint": "522b0cbc02339c2d"
 }
