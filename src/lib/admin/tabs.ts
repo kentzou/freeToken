@@ -15,7 +15,6 @@ export const TABS: { key: TabKey; label: string }[] = [
 /** 默认页＝待审变更：进后台的第一件事是清队列，不是改自己的广告位 */
 export const FIRST_TAB: TabKey = "review";
 
-export const isTabKey = (v: unknown): v is TabKey => TABS.some((t) => t.key === v);
 export const tabDomId = (key: TabKey) => `tab-${key}`;
 export const paneDomId = (key: TabKey) => `pane-${key}`;
 

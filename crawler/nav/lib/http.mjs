@@ -71,17 +71,3 @@ export async function grabText(url, { retries = 3, timeout = 20000 } = {}) {
   return { ok: false, status: 0, text: "", error: lastErr };
 }
 
-/** 只探可达性，不读正文（probe 用）。 */
-export async function probeUrl(url, { timeout = 12000 } = {}) {
-  await throttle(url);
-  try {
-    const res = await fetchWithTimeout(url, { timeout });
-    return { ok: res.ok, status: res.status, error: res.ok ? "" : `HTTP ${res.status}` };
-  } catch (e) {
-    return {
-      ok: false,
-      status: 0,
-      error: e?.name === "AbortError" ? `timeout ${timeout}ms` : String(e?.message || e),
-    };
-  }
-}

@@ -61,24 +61,3 @@ export function blocks(html, tag, classNameRe) {
   }
   return out;
 }
-
-/** 取最后一个匹配 <a ...> 开标签（用于卡片主链接）。 */
-export function firstTag(html, tag, classRe) {
-  const re = new RegExp(`<${tag}\\b[^>]*class\\s*=\\s*["'][^"']*${classRe}[^"']*["'][^>]*>`, "i");
-  const m = html.match(re);
-  return m ? m[0] : "";
-}
-
-/** 批量提取所有 <a> 标签（含闭合前内容），返回 {tag, href, text, html}。 */
-export function anchors(html, filter) {
-  const out = [];
-  const re = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
-  let m;
-  while ((m = re.exec(html))) {
-    const tag = m[0];
-    const href = attr(`<a ${m[1]}>`, "href");
-    if (filter && !filter({ href, text: cleanText(m[2]), html: m[2] })) continue;
-    out.push({ tag, href, text: cleanText(m[2]), html: m[2] });
-  }
-  return out;
-}

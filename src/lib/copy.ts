@@ -198,10 +198,6 @@ export function detailSlug(name: string, rules: CompiledRules): string {
   return `item-${(hash >>> 0).toString(36)}`;
 }
 
-export function regionOf(name: string, rules: CompiledRules): string | null {
-  return rules.regionByName[name] || null;
-}
-
 /** 静态导出无 localStorage/随机源：领取链接即清洗后的 link（码池已在清洗阶段置空） */
 export function ctaHref(card: TokenCard): string {
   return card.link || "#";
