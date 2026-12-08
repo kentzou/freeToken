@@ -143,7 +143,8 @@ describe("种子数据（上游 data.json 快照 + 本地基底 → buildSeed �
     expect(typeof wb.effect).toBe("string");
     expect(by("Qoder cn")).toBeUndefined(); // 上游名不得落库
     const q = by("阿里云 Qoder（灵码）"); // Q9 alias 生效，观点字段才保得住
-    expect(q.modality).toBe("Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · DeepSeek-V4-Pro · DeepSeek-Flash · GLM-5.3 · GLM-5.3-Flash · Kimi-K3.1-Pro · Kimi-K2.8-Preview · MiniMax-M3.1-Flash · Step-5-Preview");
+    /* 2026-12-08 /approve 后上游新增 MiniMax-M4（限免 12-08 01:00–12-12 24:00），纹理随之刷新 */
+    expect(q.modality).toBe("Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · DeepSeek-V4-Pro · DeepSeek-Flash · GLM-5.3 · GLM-5.3-Flash · Kimi-K3.1-Pro · Kimi-K2.8-Preview · MiniMax-M4（限免） · MiniMax-M3.1-Flash · Step-5-Preview");
     expect(q.limited).toBe("官方未公布（以客户端为准）");
     /* Q2：11 张仅本地存在的旧卡全部跟随下架，永不复活（名单逐字见计划 0.1） */
     const gone = [
