@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-07T02:55:53.345Z",
-  "totalModels": 464,
-  "freeModelCount": 16,
+  "fetchedAt": "2026-12-08T07:20:07.221Z",
+  "totalModels": 471,
+  "freeModelCount": 15,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
     "scope": "account",
@@ -20,17 +20,6 @@
     "verifiedAt": "2026-09-30"
   },
   "models": [
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "freeVariant": true,
-      "tokenPriceZero": true,
-      "quotaRef": "quotaPolicy",
-      "contextLength": 1024000,
-      "maxCompletionTokens": 921600,
-      "modality": "text->text",
-      "moderated": false
-    },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
       "name": "Google: Gemma 4 26B A4B  (free)",
@@ -197,5 +186,5 @@
       "moderated": false
     }
   ],
-  "sourceFingerprint": "7185fa454175396e"
+  "sourceFingerprint": "a073c8b2216366e9"
 }
