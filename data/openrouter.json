@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-08T07:20:07.221Z",
-  "totalModels": 471,
+  "fetchedAt": "2026-12-09T06:15:55.323Z",
+  "totalModels": 476,
   "freeModelCount": 15,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
@@ -73,6 +73,17 @@
       "contextLength": 262144,
       "maxCompletionTokens": 8192,
       "modality": "text->text",
+      "moderated": false
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 524288,
+      "modality": "text+image+file+audio+video->text",
       "moderated": false
     },
     {
@@ -164,17 +175,6 @@
       "moderated": false
     },
     {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "freeVariant": false,
-      "tokenPriceZero": true,
-      "quotaRef": "quotaPolicy",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "modality": "text+image+file+audio+video->text",
-      "moderated": false
-    },
-    {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
       "freeVariant": true,
@@ -186,5 +186,5 @@
       "moderated": false
     }
   ],
-  "sourceFingerprint": "a073c8b2216366e9"
+  "sourceFingerprint": "f2077e1bfb601c39"
 }
