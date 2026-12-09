@@ -1,6 +1,47 @@
 {
   "version": 1,
-  "upstreamSha": "06ccc03a5d3b7aa2acf479bc1f584907c512dfa0",
-  "detectedAt": "2026-12-08T10:56:34.165Z",
-  "changes": []
+  "upstreamSha": "b7cccfd7aa9fae0f949b1d5be0d21ae96ec173fc",
+  "detectedAt": "2026-12-09T11:43:05.529Z",
+  "changes": [
+    {
+      "kind": "card",
+      "name": "OpenCode Zen",
+      "before": {
+        "name": "OpenCode Zen",
+        "type": "工具",
+        "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · Tinsel Alpha Free · SubQ Savant 1.4 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13",
+        "rating": 3,
+        "quota": "免费模型 13 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 系列、Seaglass Alpha、SubQ Savant 1.4 等），均标 limited time、未公布截止日。",
+        "effect": "OpenCode（16 万+ Star 开源编程 Agent）自带的 Zen 模型网关，专为 coding agent 基准测试挑选并验证的模型，OpenAI 兼容接口，可配到任意编程客户端",
+        "link": "https://opencode.ai/zen",
+        "updated": "2026-12-06",
+        "v2": true,
+        "limited": "免费名单滚动轮换，以 /models 实时列表为准"
+      },
+      "after": {
+        "name": "OpenCode Zen",
+        "type": "工具",
+        "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · SubQ Savant 1.4 Free · Muse Ember 1.1 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13 Free",
+        "rating": 3,
+        "quota": "免费模型 13 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 系列、Seaglass Alpha、SubQ Savant 1.4 等），均标 limited time、未公布截止日。",
+        "effect": "OpenCode（16 万+ Star 开源编程 Agent）自带的 Zen 模型网关，专为 coding agent 基准测试挑选并验证的模型，OpenAI 兼容接口，可配到任意编程客户端",
+        "link": "https://opencode.ai/zen",
+        "updated": "2026-12-09",
+        "v2": true,
+        "limited": "免费名单滚动轮换，以 /models 实时列表为准"
+      },
+      "fields": [
+        {
+          "field": "modality",
+          "from": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · Tinsel Alpha Free · SubQ Savant 1.4 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13",
+          "to": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Seaglass Alpha Free · SubQ Savant 1.4 Free · Muse Ember 1.1 Free · Big Pickle · Tidepool Alpha · Iceman · Flint 40B · Jev 1.13 Free"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-06",
+          "to": "2026-12-09"
+        }
+      ]
+    }
+  ]
 }
