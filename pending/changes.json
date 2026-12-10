@@ -1,6 +1,50 @@
 {
   "version": 1,
-  "upstreamSha": "10cbb955ef9efca94093f0d601e1e3815ea5583f",
-  "detectedAt": "2026-12-10T08:39:45.677Z",
-  "changes": []
+  "upstreamSha": "ef5078250f43cd3f629a23d4362eef9f4eacc0f7",
+  "detectedAt": "2026-12-10T23:09:33.763Z",
+  "changes": [
+    {
+      "kind": "card",
+      "name": "OpenRouter",
+      "before": {
+        "name": "OpenRouter",
+        "type": "大模型",
+        "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
+        "rating": 3,
+        "quota": "免费模型（:free 后缀）每分钟 20 次、每日 50 次；账户累计充值满 $10 后每日上限提至 1000 次；永久免费、无截止时间。",
+        "effect": "一站式聚合 500+ 模型（GPT/Claude/Gemini/Kimi/DeepSeek 等），OpenAI 兼容接口，一个 Key 切所有模型。⚠️ 实测反馈：GLM-5.2(free) 当前报 429 错误用不了（限流/上游不可用），免费模型可用性不稳定",
+        "link": "https://openrouter.ai",
+        "extraAction": {
+          "text": "免费模型台账",
+          "link": "/openrouter/"
+        },
+        "updated": "2026-12-10",
+        "v2": true,
+        "limited": null
+      },
+      "after": {
+        "name": "OpenRouter",
+        "type": "大模型",
+        "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Particle-1 · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 12 款 :free（以 /api/v1/models 为准）",
+        "rating": 3,
+        "quota": "免费模型（:free 后缀）每分钟 20 次、每日 50 次；账户累计充值满 $10 后每日上限提至 1000 次；永久免费、无截止时间。",
+        "effect": "一站式聚合 500+ 模型（GPT/Claude/Gemini/Kimi/DeepSeek 等），OpenAI 兼容接口，一个 Key 切所有模型。⚠️ 实测反馈：GLM-5.2(free) 当前报 429 错误用不了（限流/上游不可用），免费模型可用性不稳定",
+        "link": "https://openrouter.ai",
+        "extraAction": {
+          "text": "免费模型台账",
+          "link": "/openrouter/"
+        },
+        "updated": "2026-12-10",
+        "v2": true,
+        "limited": null
+      },
+      "fields": [
+        {
+          "field": "modality",
+          "from": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
+          "to": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Particle-1 · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 12 款 :free（以 /api/v1/models 为准）"
+        }
+      ]
+    }
+  ]
 }
