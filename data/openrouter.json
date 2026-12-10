@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-09T06:15:55.323Z",
-  "totalModels": 476,
-  "freeModelCount": 15,
+  "fetchedAt": "2026-12-10T10:03:51.894Z",
+  "totalModels": 474,
+  "freeModelCount": 14,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
     "scope": "account",
@@ -142,17 +142,6 @@
       "moderated": false
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "freeVariant": true,
-      "tokenPriceZero": true,
-      "quotaRef": "quotaPolicy",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "modality": "text+image->text",
-      "moderated": false
-    },
-    {
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "freeVariant": true,
@@ -186,5 +175,5 @@
       "moderated": false
     }
   ],
-  "sourceFingerprint": "f2077e1bfb601c39"
+  "sourceFingerprint": "c333e119ee30fbc5"
 }
