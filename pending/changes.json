@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "ef5078250f43cd3f629a23d4362eef9f4eacc0f7",
-  "detectedAt": "2026-12-10T23:09:33.763Z",
+  "upstreamSha": "84323fe1c88d84c16a3bc4d82ad305282f461598",
+  "detectedAt": "2026-12-11T15:25:32.550Z",
   "changes": [
     {
       "kind": "card",
