@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-14T09:44:52.572Z",
-  "totalModels": 466,
-  "freeModelCount": 14,
+  "fetchedAt": "2026-12-15T15:50:44.800Z",
+  "totalModels": 469,
+  "freeModelCount": 16,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
     "scope": "account",
@@ -164,6 +164,17 @@
       "moderated": false
     },
     {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "modality": "text->text",
+      "moderated": false
+    },
+    {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
       "freeVariant": true,
@@ -173,7 +184,18 @@
       "maxCompletionTokens": 235929,
       "modality": "text->text",
       "moderated": false
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "modality": "text->text",
+      "moderated": false
     }
   ],
-  "sourceFingerprint": "9062d19b593f4b8e"
+  "sourceFingerprint": "08fc582331fc8d79"
 }
