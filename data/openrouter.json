@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-15T15:50:44.800Z",
-  "totalModels": 469,
-  "freeModelCount": 16,
+  "fetchedAt": "2026-12-16T09:39:18.656Z",
+  "totalModels": 473,
+  "freeModelCount": 17,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
     "scope": "account",
@@ -65,6 +65,17 @@
       "moderated": false
     },
     {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "freeVariant": false,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "modality": "text+audio->text+audio",
+      "moderated": false
+    },
+    {
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LiquidAI: LFM3-1.7B (free)",
       "freeVariant": true,
@@ -73,17 +84,6 @@
       "contextLength": 262144,
       "maxCompletionTokens": 8192,
       "modality": "text->text",
-      "moderated": false
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "freeVariant": true,
-      "tokenPriceZero": true,
-      "quotaRef": "quotaPolicy",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 524288,
-      "modality": "text+image+file+audio+video->text",
       "moderated": false
     },
     {
@@ -153,6 +153,17 @@
       "moderated": false
     },
     {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 100000,
+      "maxCompletionTokens": 90000,
+      "modality": "text->text",
+      "moderated": false
+    },
+    {
       "id": "scaledown/toolcall:free",
       "name": "ScaleDown: Toolcall (free)",
       "freeVariant": true,
@@ -197,5 +208,5 @@
       "moderated": false
     }
   ],
-  "sourceFingerprint": "08fc582331fc8d79"
+  "sourceFingerprint": "0bb2cbd2906aba1d"
 }
