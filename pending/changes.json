@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "ca29c76be86541eb8667019dbe9ff034190f0d1a",
-  "detectedAt": "2026-12-15T14:11:33.159Z",
+  "upstreamSha": "0cd3b7f0d2a4538b797f195d102ef8bb64f69b2a",
+  "detectedAt": "2026-12-16T08:43:31.338Z",
   "changes": [
     {
       "kind": "card",
@@ -143,6 +143,27 @@
           "field": "updated",
           "from": "2026-12-10",
           "to": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "天翼 AI 开放平台（星辰 Xing4.1-Preview）",
+      "before": {
+        "name": "天翼 AI 开放平台（星辰 Xing4.1-Preview）",
+        "type": "大模型",
+        "modality": "Xing4.1-Preview（285B/激活 17B、约 1M 上下文、OpenAI 兼容）",
+        "quota": "10 亿 Tokens 资源包券 0 元核销（原价 999 元），仅限 Xing4.1-Preview；领券后须 10 日内核销，资源包有效期 1 个月。",
+        "link": "https://www.teleai.com.cn/",
+        "limited": "2026-12-15",
+        "updated": "2026-12-03"
+      },
+      "after": null,
+      "fields": [
+        {
+          "field": "(整条)",
+          "from": "存在",
+          "to": null
         }
       ]
     }
