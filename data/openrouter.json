@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-17T01:57:44.458Z",
-  "totalModels": 473,
+  "fetchedAt": "2026-12-18T01:03:57.126Z",
+  "totalModels": 472,
   "freeModelCount": 17,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
@@ -208,5 +208,5 @@
       "moderated": false
     }
   ],
-  "sourceFingerprint": "e139af3acb575922"
+  "sourceFingerprint": "34e02740d88ef0aa"
 }
