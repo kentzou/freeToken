@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-19T00:57:18.705Z",
-  "totalModels": 478,
-  "freeModelCount": 17,
+  "fetchedAt": "2026-12-20T00:15:44.414Z",
+  "totalModels": 479,
+  "freeModelCount": 18,
   "quotaPolicy": {
     "source": "https://openrouter.ai/docs/limits",
     "scope": "account",
@@ -142,6 +142,17 @@
       "moderated": false
     },
     {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 131072,
+      "modality": "text->text",
+      "moderated": false
+    },
+    {
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "freeVariant": true,
@@ -208,5 +219,5 @@
       "moderated": false
     }
   ],
-  "sourceFingerprint": "e2e77f05c2ba2426"
+  "sourceFingerprint": "300f0de8e9af79d9"
 }
