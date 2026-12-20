@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "fe1b475d81968a2e241f1c4e1689c725866aefd8",
-  "detectedAt": "2026-12-19T21:30:32.264Z",
+  "upstreamSha": "8ea87860ae82ee474a127ed1f9b63caa933f000b",
+  "detectedAt": "2026-12-20T05:20:27.254Z",
   "changes": [
     {
       "kind": "card",
@@ -25,7 +25,7 @@
       "after": {
         "name": "OpenRouter",
         "type": "大模型",
-        "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Flint v1.1（含 latest 别名）· ScaleDown Toolcall / Toolcall Fast · GLM 5.3（含 latest 别名）· LFM-3 1.7B 等 13 款 :free（以 /api/v1/models 为准）",
+        "modality": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Intellect-4 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall / Toolcall Fast · GLM 5.3（含 latest 别名）· LFM-3 1.7B 等 14 款 :free（以 /api/v1/models 为准）",
         "rating": 3,
         "quota": "免费模型（:free 后缀）每分钟 20 次、每日 50 次；账户累计充值满 $10 后每日上限提至 1000 次；永久免费、无截止时间。",
         "effect": "一站式聚合 500+ 模型（GPT/Claude/Gemini/Kimi/DeepSeek 等），OpenAI 兼容接口，一个 Key 切所有模型。⚠️ 实测反馈：GLM-5.2(free) 当前报 429 错误用不了（限流/上游不可用），免费模型可用性不稳定",
@@ -34,7 +34,7 @@
           "text": "免费模型台账",
           "link": "/openrouter/"
         },
-        "updated": "2026-12-17",
+        "updated": "2026-12-20",
         "v2": true,
         "limited": null
       },
@@ -42,12 +42,12 @@
         {
           "field": "modality",
           "from": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Muse Ember 1.1 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall · LFM-3 1.7B 等 11 款 :free（以 /api/v1/models 为准）",
-          "to": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Flint v1.1（含 latest 别名）· ScaleDown Toolcall / Toolcall Fast · GLM 5.3（含 latest 别名）· LFM-3 1.7B 等 13 款 :free（以 /api/v1/models 为准）"
+          "to": "Nemotron 3 Ultra 550B / 3.5 Super-VL / 3.5 Lightning / 3 Nano Omni · Gemma 4 31B/26B · Intellect-4 · Flint v1.1（含 latest 别名）· ScaleDown Toolcall / Toolcall Fast · GLM 5.3（含 latest 别名）· LFM-3 1.7B 等 14 款 :free（以 /api/v1/models 为准）"
         },
         {
           "field": "updated",
           "from": "2026-12-10",
-          "to": "2026-12-17"
+          "to": "2026-12-20"
         }
       ]
     },
