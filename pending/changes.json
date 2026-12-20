@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "8ea87860ae82ee474a127ed1f9b63caa933f000b",
-  "detectedAt": "2026-12-20T05:20:27.254Z",
+  "upstreamSha": "de240da7e34c06370a22ba60cb8d8fe98a63bc37",
+  "detectedAt": "2026-12-20T12:39:32.953Z",
   "changes": [
     {
       "kind": "card",
@@ -169,6 +169,51 @@
           "field": "(整条)",
           "from": "存在",
           "to": null
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "微信 AI 小程序成长计划（云开发 CloudBase）",
+      "before": {
+        "name": "微信 AI 小程序成长计划（云开发 CloudBase）",
+        "type": "大模型",
+        "modality": "Hy3 · Hy4 preview · DeepSeek-V4.1-Flash · Hy Image 3.0",
+        "rating": 3,
+        "quota": "10 亿大模型 Token + 10 万张 AI 生图，自申请起 6 个月有效。",
+        "effect": "腾讯云开发 CloudBase 联合微信小程序的开发者扶持计划，模型已全面升级为混元 Hy3 与 Hy Image 3.0；全行业无类目限制，小游戏开发者同享。10 亿 Token 足够把 AI 能力『用厚』在产品里，老用户自动升级或领 120 元代金券",
+        "link": "https://cloud.tencent.com/developer/article/2705075",
+        "limited": "2026-12-31",
+        "updated": "2026-11-09",
+        "v2": true
+      },
+      "after": {
+        "name": "微信 AI 小程序成长计划（云开发 CloudBase）",
+        "type": "大模型",
+        "modality": "hy4-flash · hy4 · deepseek-v4.1-flash · deepseek-v4.1-flash-1017 · hy-image-v3.5-preview",
+        "rating": 3,
+        "quota": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。",
+        "effect": "腾讯云开发 CloudBase 联合微信小程序的开发者扶持计划，模型已全面升级为混元 Hy3 与 Hy Image 3.0；全行业无类目限制，小游戏开发者同享。10 亿 Token 足够把 AI 能力『用厚』在产品里，老用户自动升级或领 120 元代金券",
+        "link": "https://cloud.tencent.com/developer/article/2705075",
+        "limited": "2026-12-31",
+        "updated": "2026-12-20",
+        "v2": true
+      },
+      "fields": [
+        {
+          "field": "modality",
+          "from": "Hy3 · Hy4 preview · DeepSeek-V4.1-Flash · Hy Image 3.0",
+          "to": "hy4-flash · hy4 · deepseek-v4.1-flash · deepseek-v4.1-flash-1017 · hy-image-v3.5-preview"
+        },
+        {
+          "field": "quota",
+          "from": "10 亿大模型 Token + 10 万张 AI 生图，自申请起 6 个月有效。",
+          "to": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-11-09",
+          "to": "2026-12-20"
         }
       ]
     }
