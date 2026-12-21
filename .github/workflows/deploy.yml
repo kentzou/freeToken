@@ -23,9 +23,14 @@ permissions:
   pages: write
   id-token: write
 
+# 2026-12-21 连环取消事故：00:50 的 #311 排进 pages 组后一直 pending，01:25 的 #312（dispatch）
+# 反而开跑，01:31 的 #313（审核 87ebcd5 的 push）进来把 #312 取消；随后 GitHub 按「等待更久者优先」
+# 又取消了 #313，让 #311 收尾发布了旧数据 —— 最新 commit 的部署就此消失，线上停回 01:39 的旧版。
+# cancel-in-progress: true 时「谁活到最后」看排队优先级，不保证是最新 commit；
+# 改为 false：运行中的让它跑完，同组只留一个 pending 且新来者替换旧 pending，最新 commit 必然排到。
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   quality:

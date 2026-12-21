@@ -49,6 +49,10 @@ describe("workflow 结构红线（真实执行列入线上步骤，这里锁死�
   it("deploy.yml：quality → lighthouse → deploy 三级链；红线测试与 Lighthouse 门禁都在部署前", () => {
     expect(deploy.jobs.lighthouse.needs).toBe("quality");
     expect(deploy.jobs.deploy.needs).toBe("lighthouse");
+    /* 2026-12-21 #311/#312/#313 连环取消事故：cancel-in-progress:true 下最新 commit 的部署
+       被更早的等待请求挤掉，站点停回旧版本。钉死 group=pages + cancel-in-progress=false：
+       运行中的跑完，同组只留一个 pending 且新来者替换旧 pending。 */
+    expect(deploy.concurrency).toEqual({ group: "pages", "cancel-in-progress": false });
     const q = runs(deploy.jobs.quality);
     expect(q).toContain("npm run test\n");
     expect(q).toContain("npm run seed:repro");
