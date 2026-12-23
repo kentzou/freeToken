@@ -1,6 +1,6 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-22T02:56:30.720Z",
+  "fetchedAt": "2026-12-23T01:51:28.077Z",
   "totalModels": 488,
   "freeModelCount": 18,
   "quotaPolicy": {
@@ -142,6 +142,17 @@
       "moderated": false
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "freeVariant": true,
+      "tokenPriceZero": true,
+      "quotaRef": "quotaPolicy",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "modality": "text+image->text",
+      "moderated": false
+    },
+    {
       "id": "prime-intellect/intellect-4:free",
       "name": "Prime Intellect: INTELLECT-4 (free)",
       "freeVariant": true,
@@ -160,17 +171,6 @@
       "quotaRef": "quotaPolicy",
       "contextLength": 262144,
       "maxCompletionTokens": 235929,
-      "modality": "text->text",
-      "moderated": false
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "freeVariant": true,
-      "tokenPriceZero": true,
-      "quotaRef": "quotaPolicy",
-      "contextLength": 100000,
-      "maxCompletionTokens": 90000,
       "modality": "text->text",
       "moderated": false
     },
@@ -219,5 +219,5 @@
       "moderated": false
     }
   ],
-  "sourceFingerprint": "ca0dc0396bfb7d57"
+  "sourceFingerprint": "3c64b5ba7618b47a"
 }
