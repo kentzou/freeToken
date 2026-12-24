@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "f6a854c82a4e0723746f64d0d8acf69035145207",
-  "detectedAt": "2026-12-23T23:16:15.295Z",
+  "upstreamSha": "8257f37d5dd3888257d5d6f96e5e96f776fc3e54",
+  "detectedAt": "2026-12-24T06:25:19.932Z",
   "changes": [
     {
       "kind": "card",
@@ -47,6 +47,40 @@
         {
           "field": "updated",
           "from": "2026-12-20",
+          "to": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "字节 TRAE（AI IDE）",
+      "before": {
+        "name": "字节 TRAE（AI IDE）",
+        "type": "工具",
+        "modality": "Seed-2.1-Turbo · Seed-Code · DeepSeek-V4.1-Flash · DeepSeek-V4-Pro",
+        "quota": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发；经分享链接注册并登录桌面端另得 2,500 积分（邀请 500 + 新人 2,000，31 天有效）。",
+        "link": "https://www.trae.cn",
+        "limited": null,
+        "updated": "2026-11-17"
+      },
+      "after": {
+        "name": "字节 TRAE（AI IDE）",
+        "type": "工具",
+        "modality": "Seed-2.1-Turbo · Seed-Code · DeepSeek-V4.1-Flash · DeepSeek-V4-Pro",
+        "quota": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发。",
+        "link": "https://www.trae.cn",
+        "limited": null,
+        "updated": "2026-12-23"
+      },
+      "fields": [
+        {
+          "field": "quota",
+          "from": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发；经分享链接注册并登录桌面端另得 2,500 积分（邀请 500 + 新人 2,000，31 天有效）。",
+          "to": "免费档 ¥0：每月 500 积分、全部功能免费使用、2 个云端任务并发。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-11-17",
           "to": "2026-12-23"
         }
       ]
