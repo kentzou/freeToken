@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "11ca5a9efb78ee34559142e71c9de801390da9d3",
-  "detectedAt": "2026-12-24T18:58:33.459Z",
+  "upstreamSha": "fcbdbe8f88effd8844d9a98125f255474347fd65",
+  "detectedAt": "2026-12-25T06:30:08.940Z",
   "changes": [
     {
       "kind": "card",
@@ -82,6 +82,90 @@
           "field": "updated",
           "from": "2026-11-17",
           "to": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "OpenCode Zen",
+      "before": {
+        "name": "OpenCode Zen",
+        "type": "工具",
+        "modality": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Big Pickle · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free · Muse Ember 1.1 Free · SubQ Savant 1.4 Free",
+        "rating": 3,
+        "quota": "免费模型 12 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning/Super VL、Big Pickle、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13、Muse Ember 1.1、SubQ Savant 1.4），均标 limited time、未公布截止日。",
+        "effect": "OpenCode（16 万+ Star 开源编程 Agent）自带的 Zen 模型网关，专为 coding agent 基准测试挑选并验证的模型，OpenAI 兼容接口，可配到任意编程客户端",
+        "link": "https://opencode.ai/zen",
+        "updated": "2026-12-14",
+        "v2": true,
+        "limited": "免费名单滚动轮换，以 /models 实时列表为准"
+      },
+      "after": {
+        "name": "OpenCode Zen",
+        "type": "工具",
+        "modality": "DeepSeek V4.1 Flash 1214 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Big Pickle · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free",
+        "rating": 3,
+        "quota": "免费模型 11 款（DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13），均标 limited time、未公布截止日。",
+        "effect": "OpenCode（16 万+ Star 开源编程 Agent）自带的 Zen 模型网关，专为 coding agent 基准测试挑选并验证的模型，OpenAI 兼容接口，可配到任意编程客户端",
+        "link": "https://opencode.ai/zen",
+        "updated": "2026-12-25",
+        "v2": true,
+        "limited": "免费名单滚动轮换，以 /models 实时列表为准"
+      },
+      "fields": [
+        {
+          "field": "modality",
+          "from": "Hy4 flash Free · DeepSeek V4.1 Flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning / Super VL Free · Big Pickle · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free · Muse Ember 1.1 Free · SubQ Savant 1.4 Free",
+          "to": "DeepSeek V4.1 Flash 1214 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Big Pickle · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free"
+        },
+        {
+          "field": "quota",
+          "from": "免费模型 12 款（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning/Super VL、Big Pickle、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13、Muse Ember 1.1、SubQ Savant 1.4），均标 limited time、未公布截止日。",
+          "to": "免费模型 11 款（DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13），均标 limited time、未公布截止日。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-14",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "Inception Labs（Mercury 3 扩散式大模型）",
+      "before": {
+        "name": "Inception Labs（Mercury 3 扩散式大模型）",
+        "type": "大模型",
+        "modality": "mercury-3 · mercury-decide · mercury-voice",
+        "quota": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。",
+        "link": "https://platform.inceptionlabs.ai/",
+        "limited": null,
+        "updated": "2026-10-20"
+      },
+      "after": {
+        "name": "Inception Labs（Mercury 3 扩散式大模型）",
+        "type": "大模型",
+        "modality": "mercury-3 · mercury-decide · mercury-voice",
+        "quota": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。",
+        "link": "https://platform.inceptionlabs.ai/",
+        "limited": "2026-12-28",
+        "updated": "2026-12-25"
+      },
+      "fields": [
+        {
+          "field": "limited",
+          "from": null,
+          "to": "2026-12-28"
+        },
+        {
+          "field": "quota",
+          "from": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。",
+          "to": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-10-20",
+          "to": "2026-12-25"
         }
       ]
     }
