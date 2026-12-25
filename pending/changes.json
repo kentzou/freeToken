@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "fcbdbe8f88effd8844d9a98125f255474347fd65",
-  "detectedAt": "2026-12-25T06:30:08.940Z",
+  "upstreamSha": "f8a2bb636dcdf75baf1c7d7e3588951a1b676c53",
+  "detectedAt": "2026-12-25T18:51:46.907Z",
   "changes": [
     {
       "kind": "card",
@@ -165,6 +165,142 @@
         {
           "field": "updated",
           "from": "2026-10-20",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "WorkBuddy",
+      "before": {
+        "name": "WorkBuddy",
+        "type": "工具",
+        "modality": "Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro",
+        "rating": 5,
+        "quota": "Hy4 flash 限免延至 12-31（每日分配免费额度、订阅用户更高，用尽转积分）；免费档每月 500 积分、签到每日补 100。",
+        "signup": "新用户注册送 2000 积分；HY4 preview 新用户（含此前没体验过的老用户）首次开启后享 14 天每日免费额度",
+        "effect": "腾讯混元 AI 工作台，HY3（混元3）与 HY4 preview（混元4）均可直接调用，速度很快；写代码、查资料、做自动化都好用。HY3 限免至 2026-09-30；HY4 preview 分两档——新用户首开后 14 天每日免费，老用户仅夜间 23:00-次日 9:00 免费；DeepSeek-V4.1-Flash 国内独家合作，0.03x 为站内最低倍率，优惠持续到 2026-09-23；注意 HY4 为纯文本大模型、暂不具备多模态，调用其做视频/图像等生成会切到多模态模型并正常扣积分；免费体验高峰期可能排队",
+        "link": "https://www.workbuddy.cn/events/invite?inviteCode=binccyhvk7bl",
+        "limited": "2026-12-31",
+        "updated": "2026-12-09",
+        "v2": true
+      },
+      "after": {
+        "name": "WorkBuddy",
+        "type": "工具",
+        "modality": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro",
+        "rating": 5,
+        "quota": "Hy4.1 flash 客户端限免至 2027-01-31（12-24 公告）；原 Hy4 flash 限免至 2026-12-31。仅客户端限免，不提供通用免费 API；实际额度及积分扣费以客户端为准。免费档每月 500 积分、签到每日补 100（此前核验）。",
+        "signup": "新用户注册送 2000 积分；HY4 preview 新用户（含此前没体验过的老用户）首次开启后享 14 天每日免费额度",
+        "effect": "腾讯混元 AI 工作台，HY3（混元3）与 HY4 preview（混元4）均可直接调用，速度很快；写代码、查资料、做自动化都好用。HY3 限免至 2026-09-30；HY4 preview 分两档——新用户首开后 14 天每日免费，老用户仅夜间 23:00-次日 9:00 免费；DeepSeek-V4.1-Flash 国内独家合作，0.03x 为站内最低倍率，优惠持续到 2026-09-23；注意 HY4 为纯文本大模型、暂不具备多模态，调用其做视频/图像等生成会切到多模态模型并正常扣积分；免费体验高峰期可能排队",
+        "link": "https://www.workbuddy.cn/events/invite?inviteCode=binccyhvk7bl",
+        "limited": "2027-01-31",
+        "updated": "2026-12-25",
+        "v2": true
+      },
+      "fields": [
+        {
+          "field": "limited",
+          "from": "2026-12-31",
+          "to": "2027-01-31"
+        },
+        {
+          "field": "modality",
+          "from": "Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro",
+          "to": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro"
+        },
+        {
+          "field": "quota",
+          "from": "Hy4 flash 限免延至 12-31（每日分配免费额度、订阅用户更高，用尽转积分）；免费档每月 500 积分、签到每日补 100。",
+          "to": "Hy4.1 flash 客户端限免至 2027-01-31（12-24 公告）；原 Hy4 flash 限免至 2026-12-31。仅客户端限免，不提供通用免费 API；实际额度及积分扣费以客户端为准。免费档每月 500 积分、签到每日补 100（此前核验）。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-09",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "BazaarLink",
+      "before": {
+        "name": "BazaarLink",
+        "type": "大模型",
+        "modality": "DeepSeek V4 Flash",
+        "rating": 2,
+        "quota": "长期免费：10 RPM / 每天 150 次，不绑卡、无试用期；无截止时间。",
+        "effect": "中国台湾集聯科技有限公司（統一編號 62232477，登記於苗栗縣頭份市）运营的 OpenAI 完全兼容多模型聚合网关，数据驻留 AWS Tokyo（非大陆、非美本土）。免费档开放 DeepSeek-V4-Flash（284B MoE、激活 13B、1M tokens 超长上下文、最大输出 38.4 万 tokens）。支持把 model 设为「auto:free」自动路由到零成本模型；可直接对接 Claude Code、Cursor、LangChain、Dify、LiteLLM 等；额度按请求 token 数动态加权扣减，短问答实际可用次数远超 150 次",
+        "link": "https://bazaarlink.ai/free",
+        "updated": "2026-07-31",
+        "v2": true,
+        "limited": null
+      },
+      "after": {
+        "name": "BazaarLink",
+        "type": "大模型",
+        "modality": "Qwen3.7 Flash · DeepSeek Flash Free · Nemotron 3.5 Lightning Free · Beam Contributor · Glyph Cluster（共 5 款）",
+        "rating": 2,
+        "quota": "免费档 5 款模型共享额度：无充值账号 10 RPM / 60 加权单位/日，有充值账号 20 RPM / 120 加权单位/日；UTC 0 点重置，无需绑卡、无试用期与截止时间，另有 IP 防护与每账号 2 并发。",
+        "effect": "中国台湾集聯科技有限公司（統一編號 62232477，登記於苗栗縣頭份市）运营的 OpenAI 完全兼容多模型聚合网关，数据驻留 AWS Tokyo（非大陆、非美本土）。免费档开放 DeepSeek-V4-Flash（284B MoE、激活 13B、1M tokens 超长上下文、最大输出 38.4 万 tokens）。支持把 model 设为「auto:free」自动路由到零成本模型；可直接对接 Claude Code、Cursor、LangChain、Dify、LiteLLM 等；额度按请求 token 数动态加权扣减，短问答实际可用次数远超 150 次",
+        "link": "https://bazaarlink.ai/free",
+        "updated": "2026-12-25",
+        "v2": true,
+        "limited": null
+      },
+      "fields": [
+        {
+          "field": "modality",
+          "from": "DeepSeek V4 Flash",
+          "to": "Qwen3.7 Flash · DeepSeek Flash Free · Nemotron 3.5 Lightning Free · Beam Contributor · Glyph Cluster（共 5 款）"
+        },
+        {
+          "field": "quota",
+          "from": "长期免费：10 RPM / 每天 150 次，不绑卡、无试用期；无截止时间。",
+          "to": "免费档 5 款模型共享额度：无充值账号 10 RPM / 60 加权单位/日，有充值账号 20 RPM / 120 加权单位/日；UTC 0 点重置，无需绑卡、无试用期与截止时间，另有 IP 防护与每账号 2 并发。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-07-31",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "JetBrains Junie Lite（Air / CLI）",
+      "before": {
+        "name": "JetBrains Junie Lite（Air / CLI）",
+        "type": "工具",
+        "modality": "Junie Lite（当前底层 GPT-6 Luna，型号可能调整）",
+        "quota": "JetBrains 账号免费使用 Junie Lite 基础模型档（当前 GPT-6 Luna），无需绑卡；不消耗 AI 积分，官方未公布额度，offer 至 2026-12-31。",
+        "link": "https://www.jetbrains.com/junie/",
+        "limited": "2026-12-31",
+        "updated": "2026-12-21"
+      },
+      "after": {
+        "name": "JetBrains Junie Lite（Air / CLI）",
+        "type": "工具",
+        "modality": "Junie Lite（当前底层 GPT-6 Luna，型号可能调整）",
+        "quota": "JetBrains 账号免费使用 Junie Lite 常设基础模型档（当前 GPT-6 Luna，底层型号可能调整），无需绑卡、不消耗 AI 积分；官方 FAQ 明确非试用、不过期、无倒计时，未公布具体额度（正常用量近乎不限，受底层模型容量上限约束）。",
+        "link": "https://www.jetbrains.com/junie/",
+        "limited": null,
+        "updated": "2026-12-25"
+      },
+      "fields": [
+        {
+          "field": "limited",
+          "from": "2026-12-31",
+          "to": null
+        },
+        {
+          "field": "quota",
+          "from": "JetBrains 账号免费使用 Junie Lite 基础模型档（当前 GPT-6 Luna），无需绑卡；不消耗 AI 积分，官方未公布额度，offer 至 2026-12-31。",
+          "to": "JetBrains 账号免费使用 Junie Lite 常设基础模型档（当前 GPT-6 Luna，底层型号可能调整），无需绑卡、不消耗 AI 积分；官方 FAQ 明确非试用、不过期、无倒计时，未公布具体额度（正常用量近乎不限，受底层模型容量上限约束）。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-21",
           "to": "2026-12-25"
         }
       ]
