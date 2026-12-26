@@ -135,10 +135,13 @@ describe("种子数据（上游 data.json 快照 + 本地基底 → buildSeed �
     const by = (n: string) => tokens.find((t: any) => t.name === n);
     const wb = by("WorkBuddy");
     /* 2026-12-04 /approve 后事实层换成 pending 里的 after（上游 12-01 档，Hy4 flash 限免延期至 12-31），
-       不再是冻结 fixture 的 09-28 旧值——这条钉的是「审批确实生效」，不是某个历史常量。 */
-    expect(wb.updated).toBe("2026-12-09"); // Q3：事实层 updated 取上游 last_verified
-    expect(wb.quota).toBe("Hy4 flash 限免延至 12-31（每日分配免费额度、订阅用户更高，用尽转积分）；免费档每月 500 积分、签到每日补 100。"); // 上游逐字
-    expect(wb.limited).toBe("2026-12-31"); // 事实层：上游把限免截止从 11-30 再延一个月
+       不再是冻结 fixture 的 09-28 旧值——这条钉的是「审批确实生效」，不是某个历史常量。
+       2026-12-26 /approve：12-24 WorkBuddy 接入混元 Hy4.1 flash，限免至 2027-01-31（IT之家 12-24 报道）。 */
+    expect(wb.updated).toBe("2026-12-25"); // Q3：事实层 updated 取上游 last_verified
+    expect(wb.quota).toBe(
+      "Hy4.1 flash 客户端限免至 2027-01-31（12-24 公告）；原 Hy4 flash 限免至 2026-12-31。仅客户端限免，不提供通用免费 API；实际额度及积分扣费以客户端为准。免费档每月 500 积分、签到每日补 100（此前核验）。"
+    ); // 上游逐字
+    expect(wb.limited).toBe("2027-01-31"); // 事实层：限免截止随 Hy4.1 flash 延至 2027-01-31
     expect(wb.rating).toBe(5); // 观点层：上游无载体，必须从本地继承
     expect(typeof wb.effect).toBe("string");
     expect(by("Qoder cn")).toBeUndefined(); // 上游名不得落库
