@@ -22,8 +22,8 @@ jobs:
   crawl:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
       # 刻意不跑 npm ci：crawler/igetoken-deals.mjs 只用 node:fs/node:path/node:url + 仓内

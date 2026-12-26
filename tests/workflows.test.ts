@@ -79,6 +79,51 @@ describe("workflow 结构红线（真实执行列入线上步骤，这里锁死�
     expect(retry?.if).toContain("outcome == 'failure'");
   });
 
+  /* Node20 从 Actions runner 移除（官方 changelog：2026-09-23）后，声明 `runs.using: node20` 的
+     action 会被 runner 强制提升到 node24 并打警告。2026-12-21 实测 deploy run 50707398197 的日志原文：
+       「Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on
+         Node.js 24: actions/checkout@v4, actions/configure-pages@v5, actions/setup-node@v4,
+         actions/upload-artifact@ea165f8…」
+     ⇒ 这些 action 已不再跑在自己声明的运行时上，属真实告警而非样式问题。
+     各版本 `action.yml` 的 `runs.using` 现测（raw.githubusercontent.com 直读）：
+       checkout    v4=node20 / v5=node24      setup-node  v4=node20 / v5=node24
+       configure-pages v5=node20 / v6=node24  deploy-pages v4=node20 / v5=node24
+       lighthouse-ci  v11=node20 / v12,v13=node24
+     下面四条钉住「已升到 node24 那版」，并**反向**钉住 upload-pages-artifact 必须停在 v4。 */
+  it("全部 action 跑在 node24：checkout/setup-node ≥v5、configure-pages ≥v6、lighthouse-ci ≥v12", () => {
+    const all = [crawl, deploy, orCrawl, igCrawl, modelsCrawl];
+    const uses = all.flatMap((wf) =>
+      Object.values(wf.jobs as Record<string, any>).flatMap((j: any) => (j.steps || []).map((s: any) => String(s.uses || "")))
+    ).filter(Boolean);
+    const majors = (prefix: string) =>
+      uses.filter((u) => u.startsWith(prefix)).map((u) => Number(String(u.split("@")[1]).replace(/^v/, "").split(".")[0]));
+    /* 逐个断言，失败时能直接看出是哪条 action 退回旧版，而不是一句「有 node20」 */
+    for (const [prefix, min] of [
+      ["actions/checkout@", 5],
+      ["actions/setup-node@", 5],
+      ["actions/configure-pages@", 6],
+      ["actions/deploy-pages@", 5],
+      ["treosh/lighthouse-ci-action@", 12],
+    ] as const) {
+      const found = majors(prefix);
+      expect(found.length, `${prefix} 在 workflow 里一处都没引用（改名或删步骤？）`).toBeGreaterThan(0);
+      expect(Math.min(...found), `${prefix} 仍是 node20 版本，runner 会强制提升并告警`).toBeGreaterThanOrEqual(min);
+    }
+  });
+
+  it("upload-pages-artifact 必须停在 v4：v5 内部换成 upload-artifact@v7（@actions/artifact v6），与 deploy-pages v5 的 v2 取件面不匹配", () => {
+    const upload = deploy.jobs.deploy.steps.find((s: { uses?: string }) => (s.uses || "").startsWith("actions/upload-pages-artifact@"));
+    expect(upload).toBeTruthy();
+    const tag = String(upload.uses).split("@")[1];
+    /* 实测依赖链：upload-pages-artifact@v4 内部固定 upload-artifact@v4.6.2（@actions/artifact ^2.3.2）；
+       v5 内部固定 upload-artifact@v7.0.1（@actions/artifact ^6.2.0）。deploy-pages@v5.0.1 仍是 ^2.1.8，
+       且它取件走 ListArtifacts 的 twirp 端点——同源但跨大版本。本仓 #214~#218 已经因「上传绿、取件空」
+       连红三次，不再拿线上部署去赌这个跨版本面：宁可留着 node20 告警（v4 的内部 upload-artifact 被强制
+       提升到 node24 后仍能工作，实测 #306 等多次 SUCCESS），也不引入一条会静默失败的路径。
+       等 deploy-pages 升到消费 @actions/artifact v6 的版本，再一起升并把本条改成等值断言。 */
+    expect(tag).toBe("v4");
+  });
+
   it("review job 的评论者闸门（裁决 ①）：if 加 bot 排除，login 进 env，名单判定不在 yml 里", () => {
     const review = crawl.jobs.review;
     /* 四个合取项必须在同一条表达式里（终审 C1 的教训：`if:` 被写成重复键时整道 job 门形同不存在）。

@@ -36,8 +36,8 @@ jobs:
   quality:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
           cache: npm
@@ -60,8 +60,8 @@ jobs:
     needs: quality
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
           cache: npm
@@ -78,7 +78,7 @@ jobs:
           echo "本地服务 20s 内未就绪" >&2
           exit 1
       - name: Lighthouse 门禁（LCP<2.5s / CLS<0.1 / A11y≥95，不带病上线）
-        uses: treosh/lighthouse-ci-action@v11
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: .lighthouserc.json
           uploadArtifacts: true
@@ -91,8 +91,8 @@ jobs:
       name: github-pages
       url: ${{ steps.page-information.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
           cache: npm
@@ -107,7 +107,7 @@ jobs:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
           NEXT_PUBLIC_SITE_URL: https://${{ github.event.repository.owner.login }}.github.io/${{ github.event.repository.name }}
         run: npm run seo
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         with:
           # 首次部署时仓库尚未开启 Pages（Settings→Pages 未配置）会导致 Get Pages site failed；
           # enablement:true 让本 action 用 workflow 的 pages:write 权限自动建站，后续推送幂等。
@@ -116,6 +116,13 @@ jobs:
       # 但版本不是全部：2026-11-24/25 实测 v3 红（#214/#215/#216）、v4 也红过（#218）、v4 也绿过（#217）——
       # 真正的变量是 Pages 侧「取件索引」偶发缺失：上传步绿、deploy-pages 却报 No artifacts named "github-pages"；
       # 处置：同一次运行里等 20s 原样重试一次（下面两步），仍红才算真问题——不改产物、不改名、不 force。
+      #
+      # 2026-12-21 刻意**不**升 v5：v5 把内部 upload-artifact 从 v4.6.2（@actions/artifact ^2.3.2）
+      # 换成 v7.0.1（^6.2.0），而 deploy-pages@v5.0.1 仍只依赖 ^2.1.8 并用 ListArtifacts 取件。
+      # 两者跨 @actions/artifact 大版本，正是上面那三次「上传绿、取件空」最可能的触发面；
+      # 现在这个组合（v4 上传 + v5 部署）已多次 SUCCESS，没有理由拿线上部署去赌跨版本兼容。
+      # 代价是 v4 内部固定版本仍声明 node20、runner 会强制提升并打警告——可观测、且不影响产物；
+      # 等 deploy-pages 发布消费 @actions/artifact v6 的版本，再两条一起升（tests/workflows.test.ts 有钉）。
       - uses: actions/upload-pages-artifact@v4
         with:
           path: out
