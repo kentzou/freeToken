@@ -1,6 +1,28 @@
 {
   "version": 1,
-  "upstreamSha": "c17c0f334a54d8b0d2a4747b0639c671f5b6e1b5",
-  "detectedAt": "2026-12-28T06:59:13.674Z",
-  "changes": []
+  "upstreamSha": "b50783ee5122c42d51cdee516b99d3da95c8d92c",
+  "detectedAt": "2026-12-28T22:44:54.918Z",
+  "changes": [
+    {
+      "kind": "card",
+      "name": "千问办公（QwenWork，阿里）",
+      "before": {
+        "name": "千问办公（QwenWork，阿里）",
+        "type": "工具",
+        "modality": "MiniMax-M3.1-Flash（限免）· Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · GLM-5.4 · Kimi-K3.1-Pro · DeepSeek-V4-Pro · Ling-3.1-Flash",
+        "quota": "免费版 0 元：新户赠 300 积分（3 个月有效）+ 每月 1 日 100 积分；MiniMax-M3.1-Flash 限免已于 12-02 23:59 结束。",
+        "link": "https://qwenwork.cn/",
+        "limited": null,
+        "updated": "2026-12-03"
+      },
+      "after": null,
+      "fields": [
+        {
+          "field": "(整条)",
+          "from": "存在",
+          "to": null
+        }
+      ]
+    }
+  ]
 }
