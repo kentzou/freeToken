@@ -2,48 +2,5 @@
   "version": 1,
   "upstreamSha": "013beed08a3c43aa6e940bc952e023fd27232113",
   "detectedAt": "2026-12-29T07:26:15.252Z",
-  "changes": [
-    {
-      "kind": "card",
-      "name": "千问办公（QwenWork，阿里）",
-      "before": {
-        "name": "千问办公（QwenWork，阿里）",
-        "type": "工具",
-        "modality": "MiniMax-M3.1-Flash（限免）· Qwen4-Max · Qwen3.8-Max · Qwen3.8-Flash · GLM-5.4 · Kimi-K3.1-Pro · DeepSeek-V4-Pro · Ling-3.1-Flash",
-        "quota": "免费版 0 元：新户赠 300 积分（3 个月有效）+ 每月 1 日 100 积分；MiniMax-M3.1-Flash 限免已于 12-02 23:59 结束。",
-        "link": "https://qwenwork.cn/",
-        "limited": null,
-        "updated": "2026-12-03"
-      },
-      "after": null,
-      "fields": [
-        {
-          "field": "(整条)",
-          "from": "存在",
-          "to": null
-        }
-      ]
-    },
-    {
-      "kind": "card",
-      "name": "Inception Labs（Mercury 3 扩散式大模型）",
-      "before": {
-        "name": "Inception Labs（Mercury 3 扩散式大模型）",
-        "type": "大模型",
-        "modality": "mercury-3 · mercury-decide · mercury-voice",
-        "quota": "每个新账户一次性赠送 1 亿 Tokens（全模型共享，不按模型分别发放），无需绑定支付方式；Mercury 3 上线 5 折：输入 $0.10 / 输出 $0.35 每百万 Tokens（原价 $0.20 / $0.70），缓存读取 $0.01。1M 上下文、单次最多 131,072 输出 Tokens。 Mercury API 将于 2026-12-28 关停，之后无法访问服务与已提交数据，免费额度须在此前用完。",
-        "link": "https://platform.inceptionlabs.ai/",
-        "limited": "2026-12-28",
-        "updated": "2026-12-25"
-      },
-      "after": null,
-      "fields": [
-        {
-          "field": "(整条)",
-          "from": "存在",
-          "to": null
-        }
-      ]
-    }
-  ]
+  "changes": []
 }
