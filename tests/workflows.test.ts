@@ -86,11 +86,17 @@ describe("workflow 结构红线（真实执行列入线上步骤，这里锁死�
          actions/upload-artifact@ea165f8…」
      ⇒ 这些 action 已不再跑在自己声明的运行时上，属真实告警而非样式问题。
      各版本 `action.yml` 的 `runs.using` 现测（raw.githubusercontent.com 直读）：
-       checkout    v4=node20 / v5=node24      setup-node  v4=node20 / v5=node24
+       checkout    v4=node20 / v5=node24 / v6,v7=node24
+       setup-node  v4=node20 / v5=node24 / v6,v7=node24
        configure-pages v5=node20 / v6=node24  deploy-pages v4=node20 / v5=node24
        lighthouse-ci  v11=node20 / v12,v13=node24
+     2026-12-29 复查：checkout 最新 v7.0.1、setup-node 最新 v7.2.0，均 node24；checkout v6 把凭据
+     改存 $RUNNER_TEMP 独立文件（git push 仍走 includeIf 生效），v7 仅拦 pull_request_target /
+     workflow_run 下的 fork PR 检出，本仓触发面（push/schedule/workflow_dispatch/issue_comment）
+     不受影响；setup-node v7 只是内部迁 ESM，输入输出不变。两者一并从 v5 升 v7。
+     configure-pages / deploy-pages / lighthouse-ci 已是各自最新大版本，upload-pages-artifact 仍钉 v4。
      下面四条钉住「已升到 node24 那版」，并**反向**钉住 upload-pages-artifact 必须停在 v4。 */
-  it("全部 action 跑在 node24：checkout/setup-node ≥v5、configure-pages ≥v6、lighthouse-ci ≥v12", () => {
+  it("全部 action 跑在 node24：checkout/setup-node ≥v7、configure-pages ≥v6、lighthouse-ci ≥v12", () => {
     const all = [crawl, deploy, orCrawl, igCrawl, modelsCrawl];
     const uses = all.flatMap((wf) =>
       Object.values(wf.jobs as Record<string, any>).flatMap((j: any) => (j.steps || []).map((s: any) => String(s.uses || "")))
@@ -99,8 +105,8 @@ describe("workflow 结构红线（真实执行列入线上步骤，这里锁死�
       uses.filter((u) => u.startsWith(prefix)).map((u) => Number(String(u.split("@")[1]).replace(/^v/, "").split(".")[0]));
     /* 逐个断言，失败时能直接看出是哪条 action 退回旧版，而不是一句「有 node20」 */
     for (const [prefix, min] of [
-      ["actions/checkout@", 5],
-      ["actions/setup-node@", 5],
+      ["actions/checkout@", 7],
+      ["actions/setup-node@", 7],
       ["actions/configure-pages@", 6],
       ["actions/deploy-pages@", 5],
       ["treosh/lighthouse-ci-action@", 12],
