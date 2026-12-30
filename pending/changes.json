@@ -1,6 +1,41 @@
 {
   "version": 1,
-  "upstreamSha": "013beed08a3c43aa6e940bc952e023fd27232113",
-  "detectedAt": "2026-12-29T07:26:15.252Z",
-  "changes": []
+  "upstreamSha": "42b19d3496274eaadde481409814a09d0dca32b0",
+  "detectedAt": "2026-12-30T06:52:22.925Z",
+  "changes": [
+    {
+      "kind": "card",
+      "name": "蚂蚁百灵 Ling Studio",
+      "before": {
+        "name": "蚂蚁百灵 Ling Studio",
+        "type": "大模型",
+        "modality": "Ling-3.0-flash-VL · Ring-2.5-1T · Ling-1T · Ming-flash-omni",
+        "quota": "每个账号每天赠送 50 万免费计算单元（含输入与输出），每天 02:00 前完成刷新，当日未用完不结转。",
+        "link": "https://ling.tbox.cn/",
+        "limited": null,
+        "updated": "2026-10-15"
+      },
+      "after": {
+        "name": "蚂蚁百灵 Ling Studio",
+        "type": "大模型",
+        "modality": "Ling-3.0-flash-VL · Ring-2.5-1T · Ling-1T · Ming-flash-omni",
+        "quota": "新用户注册即领 20 元 Token 消费券（全模型、到账起 60 天有效）；每月 1 日向新计费账户发 10 元 Token 抵扣券（仅当月有效、不结转）。原每日 50 万 Token 免费额度已停止按日发放。",
+        "link": "https://ling.tbox.cn/",
+        "limited": null,
+        "updated": "2026-12-30"
+      },
+      "fields": [
+        {
+          "field": "quota",
+          "from": "每个账号每天赠送 50 万免费计算单元（含输入与输出），每天 02:00 前完成刷新，当日未用完不结转。",
+          "to": "新用户注册即领 20 元 Token 消费券（全模型、到账起 60 天有效）；每月 1 日向新计费账户发 10 元 Token 抵扣券（仅当月有效、不结转）。原每日 50 万 Token 免费额度已停止按日发放。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-10-15",
+          "to": "2026-12-30"
+        }
+      ]
+    }
+  ]
 }
