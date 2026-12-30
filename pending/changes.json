@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "42b19d3496274eaadde481409814a09d0dca32b0",
-  "detectedAt": "2026-12-30T06:52:22.925Z",
+  "upstreamSha": "4bebe5515cc088c2a876791f47fbe38cd492422a",
+  "detectedAt": "2026-12-30T19:45:11.811Z",
   "changes": [
     {
       "kind": "card",
@@ -34,6 +34,30 @@
           "field": "updated",
           "from": "2026-10-15",
           "to": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "火山引擎 Ark 协作计划（字节）",
+      "before": {
+        "name": "火山引擎 Ark 协作计划（字节）",
+        "type": "大模型",
+        "modality": "豆包 Doubao 系列（Seed / Pro）",
+        "rating": 5,
+        "quota": "免费额度约 200 万 token/天、每日重置，可叠加部分第三方模型；无截止时间。使用体验：用起来比较闹心，需要经常去后台查看，最近模型更替也比较快；但总的来说质量是很好的",
+        "effect": "可调用 GLM5.2 等模型，适合日常高频小任务",
+        "link": "https://console.volcengine.com/ark/region:cn-beijing/openManagement/rewardPlan",
+        "updated": "2026-09-28",
+        "v2": true,
+        "limited": null
+      },
+      "after": null,
+      "fields": [
+        {
+          "field": "(整条)",
+          "from": "存在",
+          "to": null
         }
       ]
     }
