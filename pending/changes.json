@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "4bebe5515cc088c2a876791f47fbe38cd492422a",
-  "detectedAt": "2026-12-30T19:45:11.811Z",
+  "upstreamSha": "593c30ed07e8d97115939d93c165e1e1e1365223",
+  "detectedAt": "2026-12-31T06:53:07.806Z",
   "changes": [
     {
       "kind": "card",
@@ -58,6 +58,47 @@
           "field": "(整条)",
           "from": "存在",
           "to": null
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "七牛云 Conatus Free（1024 免费模型季）",
+      "before": {
+        "name": "七牛云 Conatus Free（1024 免费模型季）",
+        "type": "大模型",
+        "modality": "Conatus 融合模型 · 1M 上下文",
+        "quota": "实名认证后每日 1 亿 Token；单笔充值满 100 元提至每日 10 亿。10/24–12/31，额度每日 0 点重置不结转。",
+        "link": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "limited": "2026-12-31",
+        "alwaysShow": true,
+        "updated": "2026-11-28"
+      },
+      "after": {
+        "name": "七牛云 Conatus Free（1024 免费模型季）",
+        "type": "大模型",
+        "modality": "Conatus 融合模型 · 1M 上下文",
+        "quota": "实名认证后每日 1 亿 Token；单笔充值满 100 元提至每日 10 亿。10/24–2027/1/31，额度每日 0 点重置不结转。",
+        "link": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "limited": "2027-01-31",
+        "alwaysShow": true,
+        "updated": "2026-12-31"
+      },
+      "fields": [
+        {
+          "field": "limited",
+          "from": "2026-12-31",
+          "to": "2027-01-31"
+        },
+        {
+          "field": "quota",
+          "from": "实名认证后每日 1 亿 Token；单笔充值满 100 元提至每日 10 亿。10/24–12/31，额度每日 0 点重置不结转。",
+          "to": "实名认证后每日 1 亿 Token；单笔充值满 100 元提至每日 10 亿。10/24–2027/1/31，额度每日 0 点重置不结转。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-11-28",
+          "to": "2026-12-31"
         }
       ]
     }
