@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "upstreamSha": "905b82b47ea48aa96e9a3696ee0e0df4d31af1ab",
-  "detectedAt": "2026-12-31T20:00:33.728Z",
+  "upstreamSha": "f62c2f6c98640bdc8b9e583943a64d0d977a36d1",
+  "detectedAt": "2027-01-01T07:16:56.928Z",
   "changes": [
     {
       "kind": "card",
@@ -99,6 +99,252 @@
           "field": "updated",
           "from": "2026-11-28",
           "to": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "WorkBuddy",
+      "before": {
+        "name": "WorkBuddy",
+        "type": "工具",
+        "modality": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro",
+        "rating": 5,
+        "quota": "Hy4.1 flash 客户端限免至 2027-01-31（12-24 公告）；原 Hy4 flash 限免至 2026-12-31。仅客户端限免，不提供通用免费 API；实际额度及积分扣费以客户端为准。免费档每月 500 积分、签到每日补 100（此前核验）。",
+        "signup": "新用户注册送 2000 积分；HY4 preview 新用户（含此前没体验过的老用户）首次开启后享 14 天每日免费额度",
+        "effect": "腾讯混元 AI 工作台，HY3（混元3）与 HY4 preview（混元4）均可直接调用，速度很快；写代码、查资料、做自动化都好用。HY3 限免至 2026-09-30；HY4 preview 分两档——新用户首开后 14 天每日免费，老用户仅夜间 23:00-次日 9:00 免费；DeepSeek-V4.1-Flash 国内独家合作，0.03x 为站内最低倍率，优惠持续到 2026-09-23；注意 HY4 为纯文本大模型、暂不具备多模态，调用其做视频/图像等生成会切到多模态模型并正常扣积分；免费体验高峰期可能排队",
+        "link": "https://www.workbuddy.cn/events/invite?inviteCode=binccyhvk7bl",
+        "limited": "2027-01-31",
+        "updated": "2026-12-25",
+        "v2": true
+      },
+      "after": {
+        "name": "WorkBuddy",
+        "type": "工具",
+        "modality": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · GLM-5.3-Flash · Kimi-K3.1-Pro",
+        "rating": 5,
+        "quota": "Hy4.1 flash 客户端限免至 2027-01-31；DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 12-31 起两周限免至 2027-01-14（每日赠送免费额度、非无限量）。仅客户端限免，不提供通用免费 API；免费档每月 500 积分、签到每日补 100。",
+        "signup": "新用户注册送 2000 积分；HY4 preview 新用户（含此前没体验过的老用户）首次开启后享 14 天每日免费额度",
+        "effect": "腾讯混元 AI 工作台，HY3（混元3）与 HY4 preview（混元4）均可直接调用，速度很快；写代码、查资料、做自动化都好用。HY3 限免至 2026-09-30；HY4 preview 分两档——新用户首开后 14 天每日免费，老用户仅夜间 23:00-次日 9:00 免费；DeepSeek-V4.1-Flash 国内独家合作，0.03x 为站内最低倍率，优惠持续到 2026-09-23；注意 HY4 为纯文本大模型、暂不具备多模态，调用其做视频/图像等生成会切到多模态模型并正常扣积分；免费体验高峰期可能排队",
+        "link": "https://www.workbuddy.cn/events/invite?inviteCode=binccyhvk7bl",
+        "limited": "2027-01-31",
+        "updated": "2027-01-01",
+        "v2": true
+      },
+      "fields": [
+        {
+          "field": "modality",
+          "from": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · Kimi-K3.1-Pro",
+          "to": "Hy4.1 flash · Hy4 flash · Hy4 · DeepSeek-V4.1-Flash · GLM-5.3-Flash · Kimi-K3.1-Pro"
+        },
+        {
+          "field": "quota",
+          "from": "Hy4.1 flash 客户端限免至 2027-01-31（12-24 公告）；原 Hy4 flash 限免至 2026-12-31。仅客户端限免，不提供通用免费 API；实际额度及积分扣费以客户端为准。免费档每月 500 积分、签到每日补 100（此前核验）。",
+          "to": "Hy4.1 flash 客户端限免至 2027-01-31；DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 12-31 起两周限免至 2027-01-14（每日赠送免费额度、非无限量）。仅客户端限免，不提供通用免费 API；免费档每月 500 积分、签到每日补 100。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-25",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "OpenCode Zen",
+      "before": {
+        "name": "OpenCode Zen",
+        "type": "工具",
+        "modality": "DeepSeek V4.1 Flash 1214 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Big Pickle · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free",
+        "rating": 3,
+        "quota": "免费模型 11 款（DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13），均标 limited time、未公布截止日。",
+        "effect": "OpenCode（16 万+ Star 开源编程 Agent）自带的 Zen 模型网关，专为 coding agent 基准测试挑选并验证的模型，OpenAI 兼容接口，可配到任意编程客户端",
+        "link": "https://opencode.ai/zen",
+        "updated": "2026-12-25",
+        "v2": true,
+        "limited": "免费名单滚动轮换，以 /models 实时列表为准"
+      },
+      "after": {
+        "name": "OpenCode Zen",
+        "type": "工具",
+        "modality": "Big Pickle · Crux-Alpha Free · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · DeepSeek V4.1 Flash 1214 Free · Flint 1.1 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Jev 1.13 Free",
+        "rating": 3,
+        "quota": "免费模型 12 款（Big Pickle、Crux-Alpha、Muse Ember 1.1、Tidepool Alpha、Iceman、DeepSeek V4.1 Flash 1214、Flint 1.1、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Jev 1.13），均标 limited time、未公布截止日。",
+        "effect": "OpenCode（16 万+ Star 开源编程 Agent）自带的 Zen 模型网关，专为 coding agent 基准测试挑选并验证的模型，OpenAI 兼容接口，可配到任意编程客户端",
+        "link": "https://opencode.ai/zen",
+        "updated": "2027-01-01",
+        "v2": true,
+        "limited": "免费名单滚动轮换，以 /models 实时列表为准"
+      },
+      "fields": [
+        {
+          "field": "modality",
+          "from": "DeepSeek V4.1 Flash 1214 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Big Pickle · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · Flint 1.1 Free · Jev 1.13 Free",
+          "to": "Big Pickle · Crux-Alpha Free · Muse Ember 1.1 Free · Tidepool Alpha Free · Iceman Free · DeepSeek V4.1 Flash 1214 Free · Flint 1.1 Free · Hy4.1 flash Free · MiMo-V2.6-Flash Free · Nemotron 3.5 Lightning Free · Nemotron 3.5 Super VL Free · Jev 1.13 Free"
+        },
+        {
+          "field": "quota",
+          "from": "免费模型 11 款（DeepSeek V4.1 Flash 1214、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Big Pickle、Muse Ember 1.1、Tidepool Alpha、Iceman、Flint 1.1、Jev 1.13），均标 limited time、未公布截止日。",
+          "to": "免费模型 12 款（Big Pickle、Crux-Alpha、Muse Ember 1.1、Tidepool Alpha、Iceman、DeepSeek V4.1 Flash 1214、Flint 1.1、Hy4.1 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL、Jev 1.13），均标 limited time、未公布截止日。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-25",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "微信 AI 小程序成长计划（云开发 CloudBase）",
+      "before": {
+        "name": "微信 AI 小程序成长计划（云开发 CloudBase）",
+        "type": "大模型",
+        "modality": "hy4-flash · hy4 · deepseek-v4.1-flash · deepseek-v4.1-flash-1017 · hy-image-v3.5-preview",
+        "rating": 3,
+        "quota": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。",
+        "effect": "腾讯云开发 CloudBase 联合微信小程序的开发者扶持计划，模型已全面升级为混元 Hy3 与 Hy Image 3.0；全行业无类目限制，小游戏开发者同享。10 亿 Token 足够把 AI 能力『用厚』在产品里，老用户自动升级或领 120 元代金券",
+        "link": "https://cloud.tencent.com/developer/article/2705075",
+        "limited": "2026-12-31",
+        "updated": "2026-12-20",
+        "v2": true
+      },
+      "after": {
+        "name": "微信 AI 小程序成长计划（云开发 CloudBase）",
+        "type": "大模型",
+        "modality": "hy4-flash · hy4 · deepseek-v4.1-flash-1214 · hy-image-v3.5-preview · pixverse-video-v7",
+        "rating": 3,
+        "quota": "三期（2027-01-01~06-30）10 亿文本 Token + 10 万张生图 + 14 亿视频 Token（需单独领），申请成功后 6 个月有效；限小程序及云开发控制台，非通用免费 API。",
+        "effect": "腾讯云开发 CloudBase 联合微信小程序的开发者扶持计划，模型已全面升级为混元 Hy3 与 Hy Image 3.0；全行业无类目限制，小游戏开发者同享。10 亿 Token 足够把 AI 能力『用厚』在产品里，老用户自动升级或领 120 元代金券",
+        "link": "https://cloud.tencent.com/developer/article/2705075",
+        "limited": "2027-06-30",
+        "updated": "2027-01-01",
+        "v2": true
+      },
+      "fields": [
+        {
+          "field": "limited",
+          "from": "2026-12-31",
+          "to": "2027-06-30"
+        },
+        {
+          "field": "modality",
+          "from": "hy4-flash · hy4 · deepseek-v4.1-flash · deepseek-v4.1-flash-1017 · hy-image-v3.5-preview",
+          "to": "hy4-flash · hy4 · deepseek-v4.1-flash-1214 · hy-image-v3.5-preview · pixverse-video-v7"
+        },
+        {
+          "field": "quota",
+          "from": "10 亿文本 Token + 10 万张生图额度，申请成功后 6 个月有效。限小程序及云开发控制台，不是通用免费 API。",
+          "to": "三期（2027-01-01~06-30）10 亿文本 Token + 10 万张生图 + 14 亿视频 Token（需单独领），申请成功后 6 个月有效；限小程序及云开发控制台，非通用免费 API。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-20",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "腾讯云 TokenHub（大模型服务平台）",
+      "before": {
+        "name": "腾讯云 TokenHub（大模型服务平台）",
+        "type": "大模型",
+        "modality": "腾讯混元 · DeepSeek-V4.1-Flash · Kimi · MiniMax 等",
+        "quota": "每个语言及多模态理解模型各 100 万 Tokens（1 年）；生视频 50 积分、混元生3D 100–500 积分；领取截止 12-31。",
+        "link": "https://console.cloud.tencent.com/tokenhub/models",
+        "limited": "2026-12-31",
+        "updated": "2026-12-26"
+      },
+      "after": {
+        "name": "腾讯云 TokenHub（大模型服务平台）",
+        "type": "大模型",
+        "modality": "Hy4.1 flash · Hy4 · DeepSeek-V4.1-Flash-1214 · GLM-5.4 · Kimi K3.1 Pro · MiniMax-M4 等",
+        "quota": "每个语言及多模态理解模型各 100 万 Tokens（领取后 1 年）；生视频 50 积分、混元生3D 100–500 积分；以控制台可领为准。",
+        "link": "https://console.cloud.tencent.com/tokenhub/models",
+        "limited": null,
+        "updated": "2027-01-01"
+      },
+      "fields": [
+        {
+          "field": "limited",
+          "from": "2026-12-31",
+          "to": null
+        },
+        {
+          "field": "modality",
+          "from": "腾讯混元 · DeepSeek-V4.1-Flash · Kimi · MiniMax 等",
+          "to": "Hy4.1 flash · Hy4 · DeepSeek-V4.1-Flash-1214 · GLM-5.4 · Kimi K3.1 Pro · MiniMax-M4 等"
+        },
+        {
+          "field": "quota",
+          "from": "每个语言及多模态理解模型各 100 万 Tokens（1 年）；生视频 50 积分、混元生3D 100–500 积分；领取截止 12-31。",
+          "to": "每个语言及多模态理解模型各 100 万 Tokens（领取后 1 年）；生视频 50 积分、混元生3D 100–500 积分；以控制台可领为准。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-26",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "Fish Audio（S3 Pro 免费 TTS API）",
+      "before": {
+        "name": "Fish Audio（S3 Pro 免费 TTS API）",
+        "type": "大模型",
+        "modality": "s3-pro-free（S3 Pro 文本转语音，68 种语言）",
+        "quota": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
+        "link": "https://fish.audio/blog/fish-audio-s3-pro",
+        "limited": "2026-12-31",
+        "updated": "2026-12-25"
+      },
+      "after": {
+        "name": "Fish Audio（S3 Pro 免费 TTS API）",
+        "type": "大模型",
+        "modality": "s3-pro-free（S3 Pro 文本转语音，68 种语言）",
+        "quota": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方定价文档 2027 年仍列为免费档。",
+        "link": "https://fish.audio/blog/fish-audio-s3-pro",
+        "limited": null,
+        "updated": "2027-01-01"
+      },
+      "fields": [
+        {
+          "field": "limited",
+          "from": "2026-12-31",
+          "to": null
+        },
+        {
+          "field": "quota",
+          "from": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方博客写明可用至 2026-12-31。",
+          "to": "旗舰 TTS 模型 s3-pro-free 按 $0 / 百万 UTF-8 字节免费调用（与付费 s3-pro 同一模型），限测试、原型与开发用途的合理使用范围，无需绑卡、按量付费档月费 $0、5 并发；官方定价文档 2027 年仍列为免费档。"
+        },
+        {
+          "field": "updated",
+          "from": "2026-12-25",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "name": "ScaleDown（5 款任务型模型 12 月免费）",
+      "before": {
+        "name": "ScaleDown（5 款任务型模型 12 月免费）",
+        "type": "大模型",
+        "modality": "Classify · Extract · Toolcall · Summarize · Compress（任务型约束解码模型，单次上下文上限 100 万 tokens）",
+        "quota": "5 款任务型模型（Classify/Extract/Toolcall/Summarize/Compress）2026 年 12 月全月免费；新账号另送 5,000 万 tokens、免绑卡。",
+        "link": "https://scaledown.ai",
+        "limited": "2026-12-31",
+        "updated": "2026-12-07"
+      },
+      "after": null,
+      "fields": [
+        {
+          "field": "(整条)",
+          "from": "存在",
+          "to": null
         }
       ]
     }
